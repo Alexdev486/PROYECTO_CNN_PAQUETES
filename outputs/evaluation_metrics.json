@@ -1,0 +1,7 @@
+{
+  "model_path": "/home/alex/proyects/proyecto_cnn_paquetes/models/model.keras",
+  "threshold": 0.5399999999999999,
+  "macro_f1": 0.6870599280237835,
+  "precision": 0.6744186046511628,
+  "recall": 0.725
+}
